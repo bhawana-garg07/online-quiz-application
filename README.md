@@ -2,7 +2,7 @@
 
 A responsive, interactive multiple-choice quiz built with **HTML, CSS and JavaScript** and deployed as a static website on **Amazon S3**.
 
-**Live demo:** `PASTE_YOUR_S3_WEBSITE_URL_HERE`
+**Live demo:** `http://quiz-app-bhawana-123.s3-website.ap-south-1.amazonaws.com`
 
 ## Objective
 Create an interactive quiz where students answer MCQs on web development and cloud basics and get instant feedback and a final score.
